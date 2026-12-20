@@ -1,0 +1,25 @@
+{
+  "name": "applefy",
+  "displayName": "Applefy",
+  "version": "0.1.0",
+  "description": "Rename AI model codenames (Fable, Opus, Sonnet, Haiku, Carbon, Neon, Astra...) using iPhone naming rules in the Claude Code status line.",
+  "author": {
+    "name": "Tlaster",
+    "url": "https://github.com/Tlaster"
+  },
+  "homepage": "https://github.com/Tlaster/applefy",
+  "repository": "https://github.com/Tlaster/applefy",
+  "license": "MIT",
+  "keywords": [
+    "statusline",
+    "iphone",
+    "apple",
+    "model-names"
+  ],
+  "commands": {
+    "setup": {
+      "source": "./commands/setup.md",
+      "description": "Configure Claude Code statusLine to display iPhone-style model names (e.g. Claude 5.5 Pro)"
+    }
+  }
+}
